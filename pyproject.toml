@@ -23,7 +23,7 @@ source = "https://github.com/zedzhen/sphinx-refs-alias"
 
 [dependency-groups]
 dev = [
-    "build==1.5.*",
+    "build==1.6.*",
     "pre-commit~=4.6",
 ]
 
