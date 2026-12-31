@@ -21,10 +21,8 @@ classifiers = [
 [project.urls]
 source = "https://github.com/zedzhen/sphinx-refs-alias"
 
-[project.optional-dependencies]
+[dependency-groups]
 dev = [
-    'black~=26.5',
-    'isort~=8.0',
     "build==1.5.*",
     "pre-commit~=4.6",
 ]
